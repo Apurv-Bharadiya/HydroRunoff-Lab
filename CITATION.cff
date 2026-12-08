@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use HydroRunoff-Lab in your teaching, engineering design, or research, please cite it as below."
+title: "HydroRunoff-Lab: Interactive NRCS TR-55 SCS-CN Rainfall-Runoff & Unit Hydrograph Workbench"
+version: 1.0.0
+date-released: 2026-12-09
+url: "https://github.com/Apurv-Bharadiya/HydroRunoff-Lab"
+authors:
+  - family-names: "Bharadiya"
+    given-names: "Apurv"
+    orcid: "https://orcid.org/0009-0009-1556-0899"
+    affiliation: "L.D. College of Engineering, Ahmedabad"
+keywords:
+  - SCS-CN
+  - NRCS TR-55
+  - Unit Hydrograph
+  - Urban Hydrology
+  - Stormwater Engineering
+  - Water Resources Engineering
+license: MIT
