@@ -9,6 +9,8 @@
   <a href="https://github.com/Apurv-Bharadiya/HydroRunoff-Lab/actions/workflows/deploy.yml"><img src="https://github.com/Apurv-Bharadiya/HydroRunoff-Lab/actions/workflows/deploy.yml/badge.svg" alt="CI/CD Deploy" /></a>
   <a href="https://github.com/Apurv-Bharadiya/HydroRunoff-Lab/blob/main/LICENSE"><img src="https://img.shields.io/static/v1?label=License&message=MIT&color=blue" alt="MIT License" /></a>
   <a href="https://www.typescriptlang.org/"><img src="https://img.shields.io/static/v1?label=TypeScript&message=React%20%2B%20Vitest&color=3178C6" alt="TypeScript + React + Vitest" /></a>
+  <a href="https://doi.org/10.5281/zenodo.24987478"><img src="https://zenodo.org/badge/github/1489042168.svg" alt="DOI"></a>
+
 </p>
 
 **[Launch Live Workbench](https://apurv-bharadiya.github.io/HydroRunoff-Lab/)** · [Engineering Capabilities](#engineering-capabilities) · [Governing Equations](#governing-equations-si-units) · [Quick Start](#quick-start) · [Citation](#citation)
